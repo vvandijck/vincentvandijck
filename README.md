@@ -35,7 +35,8 @@ The dev server runs at [http://localhost:4321](http://localhost:4321).
 ## Project structure
 
 ```text
-public/           Static assets (avatar, icons, manifest, sitemap)
+public/           Static assets (icons, robots.txt, sitemap)
+src/assets/       Images optimized at build time
 src/components/   Astro components
 src/layouts/      Page layout
 src/pages/        File-based routes

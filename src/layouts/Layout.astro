@@ -1,22 +1,45 @@
 ---
+import { getImage } from 'astro:assets'
+import avatar from '../assets/avatar.jpg'
+
 interface Props {
 	title: string
+	description?: string
 }
 
-const { title } = Astro.props
+const { title, description = 'Vincent van Dijck' } = Astro.props
+const canonicalUrl = new URL(Astro.url.pathname, Astro.site)
+const socialImage = await getImage({
+	src: avatar,
+	width: 480,
+	height: 480,
+	fit: 'cover',
+	position: 'top',
+	format: 'jpg',
+})
+const socialImageUrl = new URL(socialImage.src, Astro.site)
 ---
 
 <!doctype html>
 <html lang="en">
 	<head>
 		<meta charset="UTF-8" />
-		<meta name="description" content="Vincent van Dijck" />
+		<meta name="description" content={description} />
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
 		<link rel="icon" type="image/svg+xml" href="/svg/logo.svg" />
 		<meta name="generator" content={Astro.generator} />
-		<link rel="manifest" href="/manifest.json" />
-		<link rel="canonical" href={new URL(Astro.url.pathname, Astro.site)} />
-		<title>{title} | vincentvandijck.nl</title>
+		<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+		<link rel="canonical" href={canonicalUrl} />
+		<title>{title}</title>
+		<meta property="og:type" content="website" />
+		<meta property="og:site_name" content="vincentvandijck.nl" />
+		<meta property="og:title" content={title} />
+		<meta property="og:description" content={description} />
+		<meta property="og:url" content={canonicalUrl} />
+		<meta property="og:image" content={socialImageUrl} />
+		<meta property="og:image:width" content={socialImage.attributes.width} />
+		<meta property="og:image:height" content={socialImage.attributes.height} />
+		<meta name="twitter:card" content="summary" />
 	</head>
 	<body>
 		<slot />
