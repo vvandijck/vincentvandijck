@@ -22,3 +22,6 @@ pnpm-debug.log*
 
 # netlify
 .netlify/
+
+# Yarn
+.yarn/install-state.gz
