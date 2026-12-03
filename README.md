@@ -1,32 +1,46 @@
-# Vincentvandijck.nl
+# vincentvandijck
 
-Personal website.
+Personal website of Vincent van Dijck, built with Astro.
 
-## 🚀 Project Structure
+## Stack
 
-```text
-/
-├── public/
-│   └── favicon.svg
-├── src/
-│   ├── components/
-│   │   └── Card.astro
-│   ├── layouts/
-│   │   └── Layout.astro
-│   └── pages/
-│       └── index.astro
-└── package.json
+- **Astro 7** (static output) with TypeScript
+- **Netlify** for deployment
+
+## Prerequisites
+
+- Node.js 24.x (see `.nvmrc`)
+- Yarn 4 (via Corepack: `corepack enable`)
+
+## Development
+
+```bash
+yarn install
+yarn dev
 ```
 
-## 🧞 Commands
+The dev server runs at [http://localhost:4321](http://localhost:4321).
 
-All commands are run from the root of the project, from a terminal:
+## Scripts
 
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
+| Command          | Description                          |
+| ---------------- | ------------------------------------ |
+| `yarn dev`       | Start development server             |
+| `yarn build`     | Build the static site to `./dist/`   |
+| `yarn preview`   | Preview the production build locally |
+| `yarn typecheck` | Run `astro check`                    |
+| `yarn lint`      | Check formatting with Prettier       |
+| `yarn lintfix`   | Fix formatting with Prettier         |
+
+## Project structure
+
+```text
+public/           Static assets (avatar, icons, manifest, sitemap)
+src/components/   Astro components
+src/layouts/      Page layout
+src/pages/        File-based routes
+```
+
+## Deployment
+
+The site deploys to Netlify as a static site. Build command and publish directory are configured in `netlify.toml`.

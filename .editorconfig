@@ -1,17 +1,14 @@
-# [editorconfig.org](http://editorconfig.org)
-# Defines the coding style for different editors and IDEs.
+# https://editorconfig.org/
 
-# This is the top-most EditorConfig file
 root = true
 
 [*]
 charset = utf-8
-
-# Unix-style newlines with a newline ending every file
+indent_style = tab
+tab_width = 2
 end_of_line = lf
 insert_final_newline = true
-
-# Indentation
-indent_style = space
-indent_size = 2
 trim_trailing_whitespace = true
+
+[*.md]
+trim_trailing_whitespace = false
