@@ -1,33 +1,33 @@
 {
-	"name": "vincentvandijck",
-	"version": "2.0.0",
-	"private": true,
-	"type": "module",
-	"repository": {
-		"type": "git",
-		"url": "https://github.com/vvandijck/vincentvandijck.git"
-	},
-	"homepage": "https://www.vincentvandijck.nl",
-	"engines": {
-		"node": "24.x"
-	},
-	"packageManager": "yarn@4.19.0",
-	"scripts": {
-		"build": "astro build",
-		"dev": "astro dev",
-		"lint": "prettier --check .",
-		"lintfix": "prettier --write --list-different .",
-		"preview": "astro preview",
-		"typecheck": "astro check",
-		"astro": "astro"
-	},
-	"dependencies": {
-		"astro": "7.4.14"
-	},
-	"devDependencies": {
-		"@astrojs/check": "0.9.12",
-		"prettier": "3.10.2",
-		"prettier-plugin-astro": "1.1.2",
-		"typescript": "6.0.3"
-	}
+  "name": "vincentvandijck",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/vvandijck/vincentvandijck.git"
+  },
+  "homepage": "https://www.vincentvandijck.nl",
+  "engines": {
+    "node": "24.x"
+  },
+  "packageManager": "yarn@4.19.0",
+  "scripts": {
+    "build": "astro build",
+    "dev": "astro dev",
+    "lint": "prettier --check .",
+    "lintfix": "prettier --write --list-different .",
+    "preview": "astro preview",
+    "typecheck": "astro check",
+    "astro": "astro"
+  },
+  "dependencies": {
+    "astro": "7.4.14"
+  },
+  "devDependencies": {
+    "@astrojs/check": "0.9.12",
+    "prettier": "3.10.2",
+    "prettier-plugin-astro": "1.1.2",
+    "typescript": "6.0.3"
+  }
 }
